@@ -1,0 +1,9 @@
+# Data files: download from CMS instead
+*.csv
+*.zip
+
+# Local and editor files
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+.env
