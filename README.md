@@ -1,5 +1,3 @@
-# medicare-claims-lakehouse
-
 # Medicare Claims Lakehouse (Databricks)
 
 A learning project that builds a Bronze / Silver / Gold claims warehouse on Databricks
