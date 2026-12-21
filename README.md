@@ -27,8 +27,8 @@ Unity Catalog volume (`/Volumes/workspace/claims_bronze/raw_files/`).
 
 | Notebook | What it does |
 |---|---|
-| `01_bronze_load` | Loads the 2008 and 2009 beneficiary files and the inpatient claims file into Bronze tables |
-| `02_pyspark_basics` | T-SQL patterns in PySpark: casting, aggregation, window functions, joins, MERGE |
+| `CMS_Claims_Project_Notebook` | Loads the 2008 and 2009 beneficiary files and the inpatient claims file into Bronze tables. T-SQL patterns in PySpark: casting, aggregation, window functions, joins, MERGE|
+
 
 ## Findings so far
 
