@@ -36,6 +36,7 @@ Unity Catalog volume (`/Volumes/workspace/claims_bronze/raw_files/`).
 - **Grain:** one row in the inpatient table is one *segment* of a claim, not one claim.
   `CLM_ID` + `SEGMENT` is the unique key, so `COUNT(*)` overstates the number of claims.
 - **Referential integrity:** every claim's `DESYNPUF_ID` exists in the 2008 beneficiary file (0 orphans).
+- **Multi-segment claims:** 68 claims have a second segment. Segment 2 has no claim dates, so it is treated as a continuation of the same stay, not a separate claim. Claim-level fields (dates, provider, payment) come from segment 1; diagnosis and procedure codes are combined from both segments. Segment 2 payment amounts are excluded from claim totals.
 - **Member churn:** the 2009 beneficiary file has 114,538 members, all of whom appear in 2008.
   A simple MERGE keeps the 2008-only members as if they were current and overwrites history,
   which is why the Silver layer tracks member changes with SCD Type 2.
